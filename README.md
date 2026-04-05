@@ -1,0 +1,1 @@
+把文件夹放到pulseview里面的decoder路径里就可以了

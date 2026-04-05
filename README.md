@@ -1,1 +1,2 @@
+pulseview解码器， 写了一个格力空调和TCL空调的解码器， 方便用于自制红外遥控器
 把文件夹放到pulseview里面的decoder路径里就可以了
